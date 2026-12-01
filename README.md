@@ -29,7 +29,7 @@ Each one is tested (mypy `--strict`, CI on every push), Dockerized, and **benchm
 | Project | What it is | Measured result |
 |---|---|---|
 | [**llm-gateway**](https://github.com/Valgha/llm-gateway) · [live demo](https://llm-gateway-vvfv.onrender.com/docs) | OpenAI-compatible gateway: two-tier semantic cache, multi-provider fallback with circuit breakers, Redis Lua token-bucket rate limiting, Prometheus/Grafana cost metrics | **82%** of requests served from cache with **zero wrong answers**; p50 latency 655 → 67 ms |
-| [**ragbench**](https://github.com/Valgha/ragbench) | Hybrid RAG (BM25 + dense + RRF + cross-encoder rerank) with machine-checked citations and a BEIR evaluation harness that gates CI | From-scratch BM25 scores **0.683 nDCG@10** on SciFact (published baseline 0.665) |
+| [**ragbench**](https://github.com/Valgha/ragbench) · [live demo](https://ragbench-uk62.onrender.com) | Hybrid RAG (BM25 + dense + RRF, optional cross-encoder rerank) with machine-checked citations and a BEIR evaluation harness that gates CI | Hybrid **0.733 nDCG@10** on SciFact at 21 ms, beating BM25 (0.683) and dense (0.720) |
 | [**voiceforge**](https://github.com/Valgha/voiceforge) | Real-time voice agent: streaming VAD → STT → LangGraph tool-calling agent → sentence-streamed TTS over WebSockets, with barge-in | **25%** faster time-to-first-audio than a sequential pipeline; barge-in in **<5 ms** |
 | [**MCPxconnect**](https://github.com/Valgha/MCPxconnect) | MCP connection layer with security depth checks | |
 | [**jobflow**](https://github.com/Valgha/jobflow) | n8n-style visual workflow automation for job applications | |
