@@ -1,98 +1,63 @@
-<h1 align="center">👋 Hi, I'm <a href="https://github.com/Valgha" target="_blank">Vishal Khatawate</a></h1>
+<h1 align="center">Hi, I'm Vishal Khatawate</h1>
 
-<h3 align="center">🚀 AI/ML Engineer | LLMs | GenAI | NLP | Computer Vision | Cloud (AWS & Azure)</h3>
+<h3 align="center">AI/ML Engineer · I ship LLM systems to production: voice agents, RAG, LLM infrastructure</h3>
 
 <p align="center">
-  <a href="mailto:vhkhatawate@gmail.com"><img src="https://img.shields.io/badge/Email-vhkhatawate%40gmail.com-red?style=for-the-badge&logo=gmail"/></a>
-  <a href="https://www.linkedin.com/in/vishal-khatawate-34b445197/"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Khatawate-blue?style=for-the-badge&logo=linkedin"/></a>
+  <a href="mailto:vhkhatawate@gmail.com"><img src="https://img.shields.io/badge/Email-vhkhatawate%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/vishal-khatawate/"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Khatawate-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://valgha.github.io/vishalkhatawate.github.io/"><img src="https://img.shields.io/badge/Portfolio-222?style=for-the-badge&logo=githubpages"/></a>
 </p>
 
 ---
 
+**Now:** Forward Deployed AI Engineer at **NuPlay.ai** (via Bespoke Technology), taking LLM-powered voice agents
+and workflow automation from prototype to enterprise production.
 
-### 🧠 About Me  
+- Cut LLM inference cost **35%** and raised cache efficiency **40% → 78%**
+- Fixed a silent-data-loss rate-limit bug in a CRM integration, scaling lead processing **5K → 60K leads/day (12×)**
+- Led the first tri-party AI voice-agent workflow (caller ↔ LLM ↔ third-party APIs) at **80%+ production containment**
 
-> Passionate about creating AI-driven solutions that merge **Machine Learning, NLP, and GenAI** to make technology more **human-centered and intelligent**.
-
-- 💻 Skilled in **AI/ML**, **LLMs**, **Deep Learning**, **Computer Vision**, and **Text Processing**
-- 🧩 Experienced with **Cloud Platforms (AWS, Azure)** and **Data Engineering**
-- 🧠 Love building **end-to-end ML systems** and experimenting with **Generative AI models**
-- 🏆 Microsoft Azure AI Trophy Winner | Google Cloud Skill Badge Achiever  
-- 📍 Based in **India**
-
----
-
-## 🧩 Tech Stack & Tools  
-
-### 💻 Programming  
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🔬 Machine Learning / AI  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-6C63FF?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-FF4088?style=for-the-badge)
-![GenAI](https://img.shields.io/badge/Generative%20AI-00C853?style=for-the-badge)
-
-### 🌐 Database  
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![OracleDB](https://img.shields.io/badge/OracleDB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### ☁️ Cloud & Tools  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+**Before:** AI/ML Developer at **Vocab.AI**: CUDA-accelerated NLP intent models (88%+ accuracy), an LLM pipeline
+scoring 1,500+ customer-service transcripts/day, computer-vision search ranking (+12%).
 
 ---
 
-## 🚀 Featured Projects  
+## Featured projects
 
-| Project | Description | Tech Stack |
-|----------|--------------|-------------|
-| 🔹 [**Financial Document Reader**](https://github.com/Valgha/Financial-Document-Reader) | Extracts, classifies & summarizes key info from financial docs using **LLMs + NLP + OCR** | Python, NLP, GenAI |
-| 🔹 [**Image Caption Generation for Specially Abled People**](https://github.com/Valgha/Image-Caption-Generation-for-specially-abled-people) | AI-powered tool for generating image descriptions for visually impaired users | TensorFlow, CNN-LSTM, NLP |
-| 🔹 [**Car Rental System**](https://github.com/Valgha/Car-Rental-System) | End-to-end web app for vehicle rental management | HTML, CSS, JS, MySQL |
-| 🔹 [**Stock Market Prediction**](https://github.com/Valgha/Stock-market-prediction-) | Predicts stock trends using ML & time-series forecasting | Pandas, Scikit-learn |
-| 🔹 [**Farmer Assistant Management in Web**](https://github.com/Valgha/Farmer-Assistent-Management-in-Web) | Connects farmers & suppliers to improve transparency & profits | HTML, JS, SQL |
+Each one is tested (mypy `--strict`, CI on every push), Dockerized, and **benchmarked**, so the README reports measured numbers and how to reproduce them.
 
+| Project | What it is | Measured result |
+|---|---|---|
+| [**llm-gateway**](https://github.com/Valgha/llm-gateway) | OpenAI-compatible gateway: two-tier semantic cache, multi-provider fallback with circuit breakers, Redis Lua token-bucket rate limiting, Prometheus/Grafana cost metrics | **82%** of requests served from cache with **zero wrong answers**; p50 latency 655 → 67 ms |
+| [**ragbench**](https://github.com/Valgha/ragbench) | Hybrid RAG (BM25 + dense + RRF + cross-encoder rerank) with machine-checked citations and a BEIR evaluation harness that gates CI | From-scratch BM25 scores **0.683 nDCG@10** on SciFact (published baseline 0.665) |
+| [**voiceforge**](https://github.com/Valgha/voiceforge) | Real-time voice agent: streaming VAD → STT → LangGraph tool-calling agent → sentence-streamed TTS over WebSockets, with barge-in | **25%** faster time-to-first-audio than a sequential pipeline; barge-in in **<5 ms** |
+| [**MCPxconnect**](https://github.com/Valgha/MCPxconnect) | MCP connection layer with security depth checks | |
+| [**jobflow**](https://github.com/Valgha/jobflow) | n8n-style visual workflow automation for job applications | |
 
+<details>
+<summary>Earlier projects</summary>
 
----
+| Project | Description |
+|---|---|
+| [Financial Document Reader](https://github.com/Valgha/Financial-Document-Reader) | Entity extraction from PDF/DOCX/scans with rule-based NER + RAG (Streamlit) |
+| [Image Caption Generation](https://github.com/Valgha/Image-Caption-Generation-for-specially-abled-people) | CNN-LSTM image descriptions for visually impaired users |
+| [Stock Market Prediction](https://github.com/Valgha/Stock-market-prediction-) | Time-series forecasting with scikit-learn |
 
-## 🏆 Achievements  
-
-- 🥇 **Microsoft Azure AI Fundamentals Challenge** – Trophy Winner  
-- ☁️ **Google Cloud Ready Facilitator Program** – 15 Skill Badges    
-- 🏅 **National Hackathon Semi-Finalist** – TCE  
-
----
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valgha&layout=compact&theme=radical" alt="Top Languages" height="180em"/>
-</p>
+</details>
 
 ---
 
-## 💬 Let's Connect  
+## Stack
 
-<p align="center">
-  <a href="mailto:vhkhatawate@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/vishal-khatawate-34b445197/"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Khatawate-blue?style=for-the-badge&logo=linkedin"/></a>
-  <a href="https://github.com/Valgha"><img src="https://img.shields.io/badge/GitHub-Valgha-black?style=for-the-badge&logo=github"/></a>
-</p>
+**Languages:** Python · SQL · TypeScript
+**LLMs & agents:** OpenAI / Anthropic APIs · LangChain · LangGraph · RAG · prompt & LLM evaluation · speech (STT/TTS)
+**ML:** PyTorch · CUDA · Hugging Face Transformers · OpenCV · scikit-learn
+**Backend & infra:** FastAPI · Flask · Redis · Docker · GitHub Actions · Prometheus/Grafana · GCP · AWS · Azure
 
----
+## Achievements
 
-⭐️ *"AI isn’t just about intelligence — it’s about augmenting human potential and creating meaningful change."*
+- 🥇 Microsoft Azure AI Fundamentals Challenge: Trophy Winner
+- ☁️ Google Cloud Ready Facilitator Program: 15 skill badges
+- 🏅 National Hackathon Semi-Finalist (TCE)
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valgha&layout=compact&hide_border=true" height="150"/></p>
