@@ -5,7 +5,7 @@
 <p align="center">
   <a href="mailto:vhkhatawate@gmail.com"><img src="https://img.shields.io/badge/Email-vhkhatawate%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/vishal-khatawate/"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Khatawate-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-  <a href="https://valgha.github.io/vishalkhatawate.github.io/"><img src="https://img.shields.io/badge/Portfolio-222?style=for-the-badge&logo=githubpages"/></a>
+  <a href="https://valgha.github.io/"><img src="https://img.shields.io/badge/Portfolio-222?style=for-the-badge&logo=githubpages"/></a>
 </p>
 
 ---
